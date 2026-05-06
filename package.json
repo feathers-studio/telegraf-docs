@@ -4,6 +4,7 @@
 	"description": "Documentation and examples for Telegraf - the modern bot API framework",
 	"main": "echo.js",
 	"type": "module",
+	"packageManager": "pnpm@8.15.9",
 	"scripts": {
 		"build": "tsc"
 	},
@@ -16,12 +17,13 @@
 		"https-proxy-agent": "^5.0.1",
 		"koa": "^2.14.1",
 		"koa-body": "^6.0.1",
-		"telegraf": "^4.14.0"
+		"node-fetch": "^3.3.2",
+		"telegraf": "npm:@leask/telegraf@6.0.1"
 	},
 	"devDependencies": {
 		"@types/express": "^4.17.17",
 		"@types/koa": "^2.13.5",
-		"@types/node": "^18.14.6",
+		"@types/node": "^20.19.39",
 		"typescript": "^5.2.2"
 	}
 }
